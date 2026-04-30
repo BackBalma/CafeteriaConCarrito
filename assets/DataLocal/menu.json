@@ -1,0 +1,5 @@
+[
+    {"id":0,"nombre":"Cafe","descripcion":"capuchino asesino :P","precio":1000,"imagen":"cafe.png"},
+    {"id":1,"nombre":"Completo","descripcion":"Cotomix en Chile","precio":2000,"imagen":"completo.jpg"},
+    {"id":2,"nombre":"CocaCola","descripcion":"Espuma","precio":1600,"imagen":"gfdgfdg"}
+]
